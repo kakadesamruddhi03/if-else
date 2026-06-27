@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positive or Negative Number</title>
+</head>
+<body>
+
+    <h1>Positive or Negative Number</h1>
+
+    <label>Enter Number:</label>
+    <input type="number" id="num">
+    <br><br>
+
+    <button onclick="check()">Check</button>
+
+    <h2 id="out"></h2>
+
+    <script>
+        function check() {
+
+            let num = parseInt(document.getElementById("num").value);
+
+            if (num >= 0) {
+
+                if (num == 0) {
+                    document.getElementById("out").innerHTML = "Number is Zero";
+                }
+                else {
+                    document.getElementById("out").innerHTML = "Number is Positive";
+                }
+
+            }
+            else {
+                document.getElementById("out").innerHTML = "Number is Negative";
+            }
+
+        }
+    </script>
+
+</body>
+</html>
